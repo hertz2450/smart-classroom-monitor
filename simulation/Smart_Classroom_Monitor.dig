@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+<version>2</version>
+<attributes/>
+<visualElements>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>TEMP_HIGH</string></entry><entry><string>Description</string><string>Arduino D4 - temperature high (DHT22)</string></entry><entry><string>Default</string><int>0</int></entry></elementAttributes><pos x="400" y="0"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Arduino D4 - temperature high (DHT22)</string></entry></elementAttributes><pos x="-360" y="-12"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>HUM_HIGH</string></entry><entry><string>Description</string><string>Arduino D5 - humidity high (DHT22)</string></entry><entry><string>Default</string><int>0</int></entry></elementAttributes><pos x="400" y="40"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Arduino D5 - humidity high (DHT22)</string></entry></elementAttributes><pos x="-360" y="28"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>HUM_LOW</string></entry><entry><string>Description</string><string>Arduino D3 - humidity low (DHT22)</string></entry><entry><string>Default</string><int>0</int></entry></elementAttributes><pos x="400" y="80"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Arduino D3 - humidity low (DHT22)</string></entry></elementAttributes><pos x="-360" y="68"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>GAS_MCU</string></entry><entry><string>Description</string><string>Arduino D6 - MQ-2 analog: gas detected</string></entry><entry><string>Default</string><int>0</int></entry></elementAttributes><pos x="400" y="120"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Arduino D6 - MQ-2 analog: gas detected</string></entry></elementAttributes><pos x="-360" y="108"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>AIR_BAD</string></entry><entry><string>Description</string><string>Arduino D7 - MQ-135: air quality bad</string></entry><entry><string>Default</string><int>0</int></entry></elementAttributes><pos x="400" y="160"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Arduino D7 - MQ-135: air quality bad</string></entry></elementAttributes><pos x="-360" y="148"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>MQ2_DO</string></entry><entry><string>Description</string><string>MQ-2 DO (active-LOW: 0 = GAS DETECTED)</string></entry><entry><string>Default</string><int>1</int></entry></elementAttributes><pos x="400" y="200"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>MQ-2 DO (active-LOW: 0 = GAS DETECTED)</string></entry></elementAttributes><pos x="-360" y="188"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>FLAME_DO</string></entry><entry><string>Description</string><string>Flame sensor D0 (active-LOW: 0 = FLAME DETECTED)</string></entry><entry><string>Default</string><int>1</int></entry></elementAttributes><pos x="400" y="240"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Flame sensor D0 (active-LOW: 0 = FLAME DETECTED)</string></entry></elementAttributes><pos x="-360" y="228"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>W</string></entry><entry><string>Description</string><string>Reed switches: 1 = window/door OPEN</string></entry><entry><string>Default</string><int>0</int></entry></elementAttributes><pos x="400" y="280"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Reed switches: 1 = window/door OPEN</string></entry></elementAttributes><pos x="-360" y="268"/></visualElement>
+<visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>P</string></entry><entry><string>Description</string><string>MTS-102: 1 = class in session</string></entry><entry><string>Default</string><int>0</int></entry></elementAttributes><pos x="400" y="320"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>MTS-102: 1 = class in session</string></entry></elementAttributes><pos x="-360" y="308"/></visualElement>
+<visualElement><elementName>Not</elementName><elementAttributes></elementAttributes><pos x="1840" y="480"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>U1  74HC04 NOT</string></entry><entry><string>textFontSize</string><int>20</int></entry></elementAttributes><pos x="2420" y="452"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 1: pin 1 -&gt; 2   -&gt;  nW</string></entry></elementAttributes><pos x="2420" y="480"/></visualElement>
+<visualElement><elementName>Not</elementName><elementAttributes></elementAttributes><pos x="1840" y="580"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 2: pin 3 -&gt; 4   -&gt;  nFAN</string></entry></elementAttributes><pos x="2420" y="572"/></visualElement>
+<visualElement><elementName>Not</elementName><elementAttributes></elementAttributes><pos x="1840" y="680"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 3: pin 5 -&gt; 6   -&gt;  nDANGER</string></entry></elementAttributes><pos x="2420" y="672"/></visualElement>
+<visualElement><elementName>Not</elementName><elementAttributes></elementAttributes><pos x="1840" y="780"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 5: pin 11 -&gt; 10   -&gt;  GAS_HW</string></entry></elementAttributes><pos x="2420" y="772"/></visualElement>
+<visualElement><elementName>Not</elementName><elementAttributes></elementAttributes><pos x="1840" y="880"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 6: pin 13 -&gt; 12   -&gt;  FIRE</string></entry></elementAttributes><pos x="2420" y="872"/></visualElement>
+<visualElement><elementName>Or</elementName><elementAttributes></elementAttributes><pos x="1840" y="980"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>U2  74HC32 OR</string></entry><entry><string>textFontSize</string><int>20</int></entry></elementAttributes><pos x="2420" y="952"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 1: pin 1,2 -&gt; 3   -&gt;  COMFORT_BAD</string></entry></elementAttributes><pos x="2420" y="980"/></visualElement>
+<visualElement><elementName>Or</elementName><elementAttributes></elementAttributes><pos x="1840" y="1080"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 2: pin 4,5 -&gt; 6   -&gt;  GAS</string></entry></elementAttributes><pos x="2420" y="1072"/></visualElement>
+<visualElement><elementName>Or</elementName><elementAttributes></elementAttributes><pos x="1840" y="1180"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 3: pin 9,10 -&gt; 8   -&gt;  DANGER</string></entry></elementAttributes><pos x="2420" y="1172"/></visualElement>
+<visualElement><elementName>Or</elementName><elementAttributes></elementAttributes><pos x="1840" y="1280"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 4: pin 12,13 -&gt; 11   -&gt;  FAN</string></entry></elementAttributes><pos x="2420" y="1272"/></visualElement>
+<visualElement><elementName>Or</elementName><elementAttributes></elementAttributes><pos x="1840" y="1380"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>U3  74HC32 OR</string></entry><entry><string>textFontSize</string><int>20</int></entry></elementAttributes><pos x="2420" y="1352"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 1: pin 1,2 -&gt; 3   -&gt;  DANGER2</string></entry></elementAttributes><pos x="2420" y="1380"/></visualElement>
+<visualElement><elementName>Or</elementName><elementAttributes></elementAttributes><pos x="1840" y="1480"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 2: pin 4,5 -&gt; 6   -&gt;  MIST_OUT</string></entry></elementAttributes><pos x="2420" y="1472"/></visualElement>
+<visualElement><elementName>And</elementName><elementAttributes></elementAttributes><pos x="1840" y="1580"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>U4  74HC08 AND</string></entry><entry><string>textFontSize</string><int>20</int></entry></elementAttributes><pos x="2420" y="1552"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 1: pin 1,2 -&gt; 3   -&gt;  OPEN_WINDOW</string></entry></elementAttributes><pos x="2420" y="1580"/></visualElement>
+<visualElement><elementName>And</elementName><elementAttributes></elementAttributes><pos x="1840" y="1680"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 2: pin 4,5 -&gt; 6   -&gt;  EVACUATE</string></entry></elementAttributes><pos x="2420" y="1672"/></visualElement>
+<visualElement><elementName>And</elementName><elementAttributes></elementAttributes><pos x="1840" y="1780"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 3: pin 9,10 -&gt; 8   -&gt;  FAN_OUT</string></entry></elementAttributes><pos x="2420" y="1772"/></visualElement>
+<visualElement><elementName>And</elementName><elementAttributes></elementAttributes><pos x="1840" y="1880"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 4: pin 12,13 -&gt; 11   -&gt;  AIR_OK</string></entry></elementAttributes><pos x="2420" y="1872"/></visualElement>
+<visualElement><elementName>And</elementName><elementAttributes></elementAttributes><pos x="1840" y="1980"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>U5  CD4081 AND</string></entry><entry><string>textFontSize</string><int>20</int></entry></elementAttributes><pos x="2420" y="1952"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 1: pin 1,2 -&gt; 3   -&gt;  M1</string></entry></elementAttributes><pos x="2420" y="1980"/></visualElement>
+<visualElement><elementName>And</elementName><elementAttributes></elementAttributes><pos x="1840" y="2080"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 2: pin 5,6 -&gt; 4  (CD4000 pinout!)   -&gt;  MIST</string></entry></elementAttributes><pos x="2420" y="2072"/></visualElement>
+<visualElement><elementName>XOr</elementName><elementAttributes></elementAttributes><pos x="1840" y="2180"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>U6  CD4070 XOR</string></entry><entry><string>textFontSize</string><int>20</int></entry></elementAttributes><pos x="2420" y="2152"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 1: pin 1,2 -&gt; 3   -&gt;  SENSOR_FAULT</string></entry></elementAttributes><pos x="2420" y="2180"/></visualElement>
+<visualElement><elementName>XNOr</elementName><elementAttributes></elementAttributes><pos x="1840" y="2280"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>U7  CD4077 XNOR</string></entry><entry><string>textFontSize</string><int>20</int></entry></elementAttributes><pos x="2420" y="2252"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>gate 1: pin 1,2 -&gt; 3   -&gt;  SENSORS_OK</string></entry></elementAttributes><pos x="2420" y="2280"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>AIR_OK</string></entry><entry><string>Color</string><awt-color><red>0</red><green>200</green><blue>0</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Air OK</string></entry></elementAttributes><pos x="2500" y="2440"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Air OK</string></entry></elementAttributes><pos x="2760" y="2428"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>FAN_OUT</string></entry><entry><string>Color</string><awt-color><red>0</red><green>120</green><blue>255</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Fan + Arduino A2 (window servo)</string></entry></elementAttributes><pos x="2500" y="2480"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Fan + Arduino A2 (window servo)</string></entry></elementAttributes><pos x="2760" y="2468"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>OPEN_WINDOW</string></entry><entry><string>Color</string><awt-color><red>255</red><green>210</green><blue>0</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Open-the-window warning</string></entry></elementAttributes><pos x="2500" y="2520"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Open-the-window warning</string></entry></elementAttributes><pos x="2760" y="2508"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>EVACUATE</string></entry><entry><string>Color</string><awt-color><red>255</red><green>120</green><blue>0</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Evacuate: Arduino A3 (door servo)</string></entry></elementAttributes><pos x="2500" y="2560"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Evacuate: Arduino A3 (door servo)</string></entry></elementAttributes><pos x="2760" y="2548"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>DANGER2</string></entry><entry><string>Color</string><awt-color><red>255</red><green>0</green><blue>0</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Danger LED + buzzer</string></entry></elementAttributes><pos x="2500" y="2600"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Danger LED + buzzer</string></entry></elementAttributes><pos x="2760" y="2588"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>MIST_OUT</string></entry><entry><string>Color</string><awt-color><red>120</red><green>200</green><blue>255</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Mist module</string></entry></elementAttributes><pos x="2500" y="2640"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Mist module</string></entry></elementAttributes><pos x="2760" y="2628"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>FIRE</string></entry><entry><string>Color</string><awt-color><red>255</red><green>0</green><blue>0</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Fire</string></entry></elementAttributes><pos x="2500" y="2680"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Fire</string></entry></elementAttributes><pos x="2760" y="2668"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>SENSOR_FAULT</string></entry><entry><string>Color</string><awt-color><red>255</red><green>0</green><blue>0</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Sensor fault (XOR)</string></entry></elementAttributes><pos x="2500" y="2720"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Sensor fault (XOR)</string></entry></elementAttributes><pos x="2760" y="2708"/></visualElement>
+<visualElement><elementName>LED</elementName><elementAttributes><entry><string>Label</string><string>SENSORS_OK</string></entry><entry><string>Color</string><awt-color><red>0</red><green>200</green><blue>0</blue><alpha>255</alpha></awt-color></entry><entry><string>Description</string><string>Sensors consistent (XNOR)</string></entry></elementAttributes><pos x="2500" y="2760"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Sensors consistent (XNOR)</string></entry></elementAttributes><pos x="2760" y="2748"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>TEMP_HIGH</string></entry></elementAttributes><pos x="604" y="436"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>HUM_HIGH</string></entry></elementAttributes><pos x="644" y="414"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>HUM_LOW</string></entry></elementAttributes><pos x="684" y="392"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>GAS_MCU</string></entry></elementAttributes><pos x="724" y="370"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>AIR_BAD</string></entry></elementAttributes><pos x="764" y="348"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>MQ2_DO</string></entry></elementAttributes><pos x="804" y="326"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>FLAME_DO</string></entry></elementAttributes><pos x="844" y="436"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>W</string></entry></elementAttributes><pos x="884" y="414"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>P</string></entry></elementAttributes><pos x="924" y="392"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>nW</string></entry></elementAttributes><pos x="964" y="370"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>nFAN</string></entry></elementAttributes><pos x="1004" y="348"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>nDANGER</string></entry></elementAttributes><pos x="1044" y="326"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>GAS_HW</string></entry></elementAttributes><pos x="1084" y="436"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>FIRE</string></entry></elementAttributes><pos x="1124" y="414"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>COMFORT_BAD</string></entry></elementAttributes><pos x="1164" y="392"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>GAS</string></entry></elementAttributes><pos x="1204" y="370"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>DANGER</string></entry></elementAttributes><pos x="1244" y="348"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>FAN</string></entry></elementAttributes><pos x="1284" y="326"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>DANGER2</string></entry></elementAttributes><pos x="1324" y="436"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>MIST_OUT</string></entry></elementAttributes><pos x="1364" y="414"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>OPEN_WINDOW</string></entry></elementAttributes><pos x="1404" y="392"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>EVACUATE</string></entry></elementAttributes><pos x="1444" y="370"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>FAN_OUT</string></entry></elementAttributes><pos x="1484" y="348"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>AIR_OK</string></entry></elementAttributes><pos x="1524" y="326"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>M1</string></entry></elementAttributes><pos x="1564" y="436"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>MIST</string></entry></elementAttributes><pos x="1604" y="414"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>SENSOR_FAULT</string></entry></elementAttributes><pos x="1644" y="392"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>SENSORS_OK</string></entry></elementAttributes><pos x="1684" y="370"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>MTE 293 - Smart Classroom Air-Quality &amp; Safety Monitor</string></entry><entry><string>textFontSize</string><int>32</int></entry></elementAttributes><pos x="-360" y="-200"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Single file, real wires. The vertical lines (buses) are the signals; the labels above them name each signal.</string></entry></elementAttributes><pos x="-360" y="-155"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>Press Play to start, click the inputs on the left, watch the LEDs on the right. The text next to each gate shows its chip and pin numbers.</string></entry></elementAttributes><pos x="-360" y="-130"/></visualElement>
+<visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>MQ2_DO and FLAME_DO are active-LOW: 1 = normal, 0 = gas / flame DETECTED.  Simulation &gt; Run Tests (F8) checks all 512 input combinations.</string></entry></elementAttributes><pos x="-360" y="-105"/></visualElement>
+<visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>TestAll512</string></entry><entry><string>Testdata</string><testData><dataString>TEMP_HIGH HUM_HIGH HUM_LOW GAS_MCU AIR_BAD MQ2_DO FLAME_DO W P AIR_OK FAN_OUT OPEN_WINDOW EVACUATE DANGER2 MIST_OUT FIRE SENSOR_FAULT SENSORS_OK
+0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 0 0 0 0 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 0 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 0 0 0 0 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 0 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 0 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 0 0 0 1 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 0 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 1
+0 0 0 0 0 1 1 0 1 1 0 0 0 0 0 0 0 1
+0 0 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 1
+0 0 0 0 0 1 1 1 1 1 0 0 0 0 0 0 0 1
+0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 0 0 1 0 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 0 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 0 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 0 0 1 0 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 0 0 1 0 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 0 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 0 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 0 0 0 1 1 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 0 0 1 1 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 0 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 0 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 0 0 1 1 1 0 0 0 1 0 0 1 0 0 0 1
+0 0 0 0 1 1 1 0 1 0 1 0 1 1 0 0 0 1
+0 0 0 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+0 0 0 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 0 1 0 0 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 0 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 0 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 0 1
+0 0 0 1 0 0 1 0 1 0 1 0 1 1 0 0 0 1
+0 0 0 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 0 0 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 0 0 1 0 1 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 0 1 0 1 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 0 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 0 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 0 1 0 1 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 0 1 0 1 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 0 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 0 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+0 0 0 1 1 0 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 0 1 1 0 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 0 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 0 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 0 1 1 0 1 0 0 0 1 0 0 1 0 0 0 1
+0 0 0 1 1 0 1 0 1 0 1 0 1 1 0 0 0 1
+0 0 0 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 0 0 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 0 0 1 1 1 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 0 1 1 1 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 0 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 0 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 0 1 1 1 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 0 1 1 1 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 0 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 0 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+0 0 1 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 1 0 0 0 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 1 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 1 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 1 0 0 0 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 1 0 0 0 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 1 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 1 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 0 1 0 0 1 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 1 0 0 1 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 1 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 1 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 1 0 0 1 1 0 0 1 0 0 0 0 1 0 0 1
+0 0 1 0 0 1 1 0 1 1 0 0 0 0 1 0 0 1
+0 0 1 0 0 1 1 1 0 1 0 0 0 0 0 0 0 1
+0 0 1 0 0 1 1 1 1 1 0 0 0 0 0 0 0 1
+0 0 1 0 1 0 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 1 0 1 0 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 1 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 1 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 1 0 1 0 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 1 0 1 0 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 1 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 1 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 0 1 0 1 1 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 1 0 1 1 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 1 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 1 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 1 0 1 1 1 0 0 0 1 0 0 1 0 0 0 1
+0 0 1 0 1 1 1 0 1 0 1 0 1 1 0 0 0 1
+0 0 1 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+0 0 1 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+0 0 1 1 0 0 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 1 1 0 0 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 1 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 1 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 1 1 0 0 1 0 0 0 1 0 0 1 0 0 0 1
+0 0 1 1 0 0 1 0 1 0 1 0 1 1 0 0 0 1
+0 0 1 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 0 1 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 0 1 1 0 1 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 1 1 0 1 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 1 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 1 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 1 1 0 1 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 1 1 0 1 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 1 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 1 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+0 0 1 1 1 0 0 0 0 0 0 0 0 1 1 1 0 1
+0 0 1 1 1 0 0 0 1 0 0 0 1 1 1 1 0 1
+0 0 1 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 0 1 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 0 1 1 1 0 1 0 0 0 1 0 0 1 0 0 0 1
+0 0 1 1 1 0 1 0 1 0 1 0 1 1 0 0 0 1
+0 0 1 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 0 1 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 0 1 1 1 1 0 0 0 0 0 0 0 1 1 1 1 0
+0 0 1 1 1 1 0 0 1 0 0 0 1 1 1 1 1 0
+0 0 1 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 0 1 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 0 1 1 1 1 1 0 0 0 1 0 0 1 0 0 1 0
+0 0 1 1 1 1 1 0 1 0 1 0 1 1 0 0 1 0
+0 0 1 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 0 1 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 0 0 0 0 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 0 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 0 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 0 0 0 0 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 0 0 0 0 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 0 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 0 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 0 0 0 1 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 0 0 0 1 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 0 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 0 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 0 0 0 1 1 0 0 0 1 1 0 0 0 0 0 1
+0 1 0 0 0 1 1 0 1 0 1 1 0 0 0 0 0 1
+0 1 0 0 0 1 1 1 0 0 1 0 0 0 0 0 0 1
+0 1 0 0 0 1 1 1 1 0 1 0 0 0 0 0 0 1
+0 1 0 0 1 0 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 0 0 1 0 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 0 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 0 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 0 0 1 0 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 0 0 1 0 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 0 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 0 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 0 0 1 1 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 0 0 1 1 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 0 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 0 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 0 0 1 1 1 0 0 0 1 1 0 1 0 0 0 1
+0 1 0 0 1 1 1 0 1 0 1 1 1 1 0 0 0 1
+0 1 0 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+0 1 0 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+0 1 0 1 0 0 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 0 1 0 0 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 0 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 0 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 0 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1
+0 1 0 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1
+0 1 0 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 1 0 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 1 0 1 0 1 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 0 1 0 1 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 0 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 0 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 0 1 0 1 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 0 1 0 1 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 0 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 0 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 0 1 1 0 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 0 1 1 0 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 0 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 0 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 0 1 1 0 1 0 0 0 1 1 0 1 0 0 0 1
+0 1 0 1 1 0 1 0 1 0 1 1 1 1 0 0 0 1
+0 1 0 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 1 0 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 1 0 1 1 1 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 0 1 1 1 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 0 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 0 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 0 1 1 1 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 0 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 0 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 0 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 1 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 1 0 0 0 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 1 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 1 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 1 0 0 0 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 1 0 0 0 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 1 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 1 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 1 0 0 1 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 1 0 0 1 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 1 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 1 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 1 0 0 1 1 0 0 0 1 1 0 0 1 0 0 1
+0 1 1 0 0 1 1 0 1 0 1 1 0 0 1 0 0 1
+0 1 1 0 0 1 1 1 0 0 1 0 0 0 0 0 0 1
+0 1 1 0 0 1 1 1 1 0 1 0 0 0 0 0 0 1
+0 1 1 0 1 0 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 1 0 1 0 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 1 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 1 0 1 0 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 1 0 1 0 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 1 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 1 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 1 0 1 1 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 1 0 1 1 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 1 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 1 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 0 1
+0 1 1 0 1 1 1 0 1 0 1 1 1 1 0 0 0 1
+0 1 1 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+0 1 1 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+0 1 1 1 0 0 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 1 1 0 0 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 1 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 1 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 1 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1
+0 1 1 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1
+0 1 1 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 1 1 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 1 1 1 0 1 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 1 1 0 1 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 1 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 1 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 1 1 0 1 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 1 1 0 1 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 1 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 1 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+0 1 1 1 1 0 0 0 0 0 0 1 0 1 1 1 0 1
+0 1 1 1 1 0 0 0 1 0 0 1 1 1 1 1 0 1
+0 1 1 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+0 1 1 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+0 1 1 1 1 0 1 0 0 0 1 1 0 1 0 0 0 1
+0 1 1 1 1 0 1 0 1 0 1 1 1 1 0 0 0 1
+0 1 1 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+0 1 1 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+0 1 1 1 1 1 0 0 0 0 0 1 0 1 1 1 1 0
+0 1 1 1 1 1 0 0 1 0 0 1 1 1 1 1 1 0
+0 1 1 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+0 1 1 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+0 1 1 1 1 1 1 0 0 0 1 1 0 1 0 0 1 0
+0 1 1 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0
+0 1 1 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+0 1 1 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 0 0 0 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 0 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 0 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 0 0 0 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 0 0 0 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 0 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 0 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 0 0 0 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 0 0 0 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 0 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 0 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 0 0 0 1 1 0 0 0 1 1 0 0 0 0 0 1
+1 0 0 0 0 1 1 0 1 0 1 1 0 0 0 0 0 1
+1 0 0 0 0 1 1 1 0 0 1 0 0 0 0 0 0 1
+1 0 0 0 0 1 1 1 1 0 1 0 0 0 0 0 0 1
+1 0 0 0 1 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 0 0 1 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 0 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 0 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 0 0 1 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 0 0 1 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 0 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 0 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 0 0 1 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 0 0 1 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 0 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 0 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 0 0 1 1 1 0 0 0 1 1 0 1 0 0 0 1
+1 0 0 0 1 1 1 0 1 0 1 1 1 1 0 0 0 1
+1 0 0 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+1 0 0 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+1 0 0 1 0 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 0 1 0 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 0 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 0 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 0 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 0 0 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 0 0 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 0 0 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 0 0 1 0 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 0 1 0 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 0 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 0 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 0 1 0 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 0 1 0 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 0 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 0 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 0 1 1 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 0 1 1 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 0 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 0 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 0 1 1 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 0 0 1 1 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 0 0 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 0 0 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 0 0 1 1 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 0 1 1 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 0 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 0 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 0 1 1 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 0 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 0 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 0 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 1 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 1 0 0 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 1 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 1 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 1 0 0 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 1 0 0 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 1 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 1 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 1 0 0 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 1 0 0 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 1 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 1 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 1 0 0 1 1 0 0 0 1 1 0 0 1 0 0 1
+1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 0 0 1
+1 0 1 0 0 1 1 1 0 0 1 0 0 0 0 0 0 1
+1 0 1 0 0 1 1 1 1 0 1 0 0 0 0 0 0 1
+1 0 1 0 1 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 1 0 1 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 1 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 1 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 1 0 1 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 1 0 1 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 1 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 1 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 1 0 1 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 1 0 1 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 1 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 1 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 1 0 1 1 1 0 0 0 1 1 0 1 0 0 0 1
+1 0 1 0 1 1 1 0 1 0 1 1 1 1 0 0 0 1
+1 0 1 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+1 0 1 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+1 0 1 1 0 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 1 1 0 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 1 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 1 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 1 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 0 1 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 0 1 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 0 1 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 0 1 1 0 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 1 1 0 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 1 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 1 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 1 1 0 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 1 1 0 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 1 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 1 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 0 1 1 1 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 0 1 1 1 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 0 1 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 0 1 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 0 1 1 1 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 0 1 1 1 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 0 1 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 0 1 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 0 1 1 1 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 0 1 1 1 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 0 1 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 0 1 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 0 1 1 1 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 0 1 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 0 1 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 0 1 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 0 0 0 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 0 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 0 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 0 0 0 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 0 0 0 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 0 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 0 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 0 0 0 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 0 0 0 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 0 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 0 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 0 0 0 1 1 0 0 0 1 1 0 0 0 0 0 1
+1 1 0 0 0 1 1 0 1 0 1 1 0 0 0 0 0 1
+1 1 0 0 0 1 1 1 0 0 1 0 0 0 0 0 0 1
+1 1 0 0 0 1 1 1 1 0 1 0 0 0 0 0 0 1
+1 1 0 0 1 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 0 0 1 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 0 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 0 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 0 0 1 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 0 0 1 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 0 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 0 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 0 0 1 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 0 0 1 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 0 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 0 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 0 0 1 1 1 0 0 0 1 1 0 1 0 0 0 1
+1 1 0 0 1 1 1 0 1 0 1 1 1 1 0 0 0 1
+1 1 0 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+1 1 0 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+1 1 0 1 0 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 0 1 0 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 0 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 0 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 0 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 1 0 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 1 0 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 1 0 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 1 0 1 0 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 0 1 0 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 0 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 0 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 0 1 0 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 0 1 0 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 0 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 0 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 0 1 1 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 0 1 1 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 0 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 0 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 0 1 1 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 1 0 1 1 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 1 0 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 1 0 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 1 0 1 1 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 0 1 1 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 0 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 0 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 0 1 1 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 0 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 0 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 0 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 1 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 1 0 0 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 1 0 0 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 1 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 1 0 0 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 1 0 0 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 1 0 0 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 1 0 0 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 1 0 0 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 1 0 0 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 1 0 0 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 1 0 0 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 1 0 0 1 1 0 0 0 1 1 0 0 1 0 0 1
+1 1 1 0 0 1 1 0 1 0 1 1 0 0 1 0 0 1
+1 1 1 0 0 1 1 1 0 0 1 0 0 0 0 0 0 1
+1 1 1 0 0 1 1 1 1 0 1 0 0 0 0 0 0 1
+1 1 1 0 1 0 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 1 0 1 0 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 1 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 1 0 1 0 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 1 0 1 0 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 1 0 1 0 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 1 0 1 0 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 1 0 1 1 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 1 0 1 1 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 1 0 1 1 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 1 0 1 1 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 1 0 1 1 1 0 0 0 1 1 0 1 0 0 0 1
+1 1 1 0 1 1 1 0 1 0 1 1 1 1 0 0 0 1
+1 1 1 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1
+1 1 1 0 1 1 1 1 1 0 1 0 1 1 0 0 0 1
+1 1 1 1 0 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 1 1 0 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 1 1 0 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 1 1 0 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 1 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 1 1 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 1 1 1 0 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 1 1 1 0 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 1 1 1 0 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 1 1 0 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 1 1 0 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 1 1 0 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 1 1 0 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 1 1 0 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 1 1 0 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 1 1 0 1 1 1 1 0 1 0 1 1 0 0 1 0
+1 1 1 1 1 0 0 0 0 0 0 1 0 1 1 1 0 1
+1 1 1 1 1 0 0 0 1 0 0 1 1 1 1 1 0 1
+1 1 1 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1
+1 1 1 1 1 0 0 1 1 0 0 0 1 1 1 1 0 1
+1 1 1 1 1 0 1 0 0 0 1 1 0 1 0 0 0 1
+1 1 1 1 1 0 1 0 1 0 1 1 1 1 0 0 0 1
+1 1 1 1 1 0 1 1 0 0 1 0 0 1 0 0 0 1
+1 1 1 1 1 0 1 1 1 0 1 0 1 1 0 0 0 1
+1 1 1 1 1 1 0 0 0 0 0 1 0 1 1 1 1 0
+1 1 1 1 1 1 0 0 1 0 0 1 1 1 1 1 1 0
+1 1 1 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0
+1 1 1 1 1 1 0 1 1 0 0 0 1 1 1 1 1 0
+1 1 1 1 1 1 1 0 0 0 1 1 0 1 0 0 1 0
+1 1 1 1 1 1 1 0 1 0 1 1 1 1 0 0 1 0
+1 1 1 1 1 1 1 1 0 0 1 0 0 1 0 0 1 0
+1 1 1 1 1 1 1 1 1 0 1 0 1 1 0 0 1 0
+</dataString></testData></entry></elementAttributes><pos x="-360" y="2440"/></visualElement>
+</visualElements>
+<wires>
+<wire><p1 x="400" y="0"/><p2 x="600" y="0"/></wire>
+<wire><p1 x="400" y="40"/><p2 x="640" y="40"/></wire>
+<wire><p1 x="400" y="80"/><p2 x="680" y="80"/></wire>
+<wire><p1 x="400" y="120"/><p2 x="720" y="120"/></wire>
+<wire><p1 x="400" y="160"/><p2 x="760" y="160"/></wire>
+<wire><p1 x="400" y="200"/><p2 x="800" y="200"/></wire>
+<wire><p1 x="400" y="240"/><p2 x="840" y="240"/></wire>
+<wire><p1 x="400" y="280"/><p2 x="880" y="280"/></wire>
+<wire><p1 x="400" y="320"/><p2 x="920" y="320"/></wire>
+<wire><p1 x="880" y="480"/><p2 x="1840" y="480"/></wire>
+<wire><p1 x="1880" y="480"/><p2 x="2000" y="480"/></wire>
+<wire><p1 x="2000" y="480"/><p2 x="2000" y="540"/></wire>
+<wire><p1 x="2000" y="540"/><p2 x="960" y="540"/></wire>
+<wire><p1 x="1280" y="580"/><p2 x="1840" y="580"/></wire>
+<wire><p1 x="1880" y="580"/><p2 x="2020" y="580"/></wire>
+<wire><p1 x="2020" y="580"/><p2 x="2020" y="640"/></wire>
+<wire><p1 x="2020" y="640"/><p2 x="1000" y="640"/></wire>
+<wire><p1 x="1240" y="680"/><p2 x="1840" y="680"/></wire>
+<wire><p1 x="1880" y="680"/><p2 x="2040" y="680"/></wire>
+<wire><p1 x="2040" y="680"/><p2 x="2040" y="740"/></wire>
+<wire><p1 x="2040" y="740"/><p2 x="1040" y="740"/></wire>
+<wire><p1 x="800" y="780"/><p2 x="1840" y="780"/></wire>
+<wire><p1 x="1880" y="780"/><p2 x="2060" y="780"/></wire>
+<wire><p1 x="2060" y="780"/><p2 x="2060" y="840"/></wire>
+<wire><p1 x="2060" y="840"/><p2 x="1080" y="840"/></wire>
+<wire><p1 x="840" y="880"/><p2 x="1840" y="880"/></wire>
+<wire><p1 x="1880" y="880"/><p2 x="2080" y="880"/></wire>
+<wire><p1 x="2080" y="880"/><p2 x="2080" y="940"/></wire>
+<wire><p1 x="2080" y="940"/><p2 x="1120" y="940"/></wire>
+<wire><p1 x="600" y="980"/><p2 x="1840" y="980"/></wire>
+<wire><p1 x="640" y="1020"/><p2 x="1840" y="1020"/></wire>
+<wire><p1 x="1900" y="1000"/><p2 x="2100" y="1000"/></wire>
+<wire><p1 x="2100" y="1000"/><p2 x="2100" y="1040"/></wire>
+<wire><p1 x="2100" y="1040"/><p2 x="1160" y="1040"/></wire>
+<wire><p1 x="1080" y="1080"/><p2 x="1840" y="1080"/></wire>
+<wire><p1 x="720" y="1120"/><p2 x="1840" y="1120"/></wire>
+<wire><p1 x="1900" y="1100"/><p2 x="2120" y="1100"/></wire>
+<wire><p1 x="2120" y="1100"/><p2 x="2120" y="1140"/></wire>
+<wire><p1 x="2120" y="1140"/><p2 x="1200" y="1140"/></wire>
+<wire><p1 x="1200" y="1180"/><p2 x="1840" y="1180"/></wire>
+<wire><p1 x="760" y="1220"/><p2 x="1840" y="1220"/></wire>
+<wire><p1 x="1900" y="1200"/><p2 x="2140" y="1200"/></wire>
+<wire><p1 x="2140" y="1200"/><p2 x="2140" y="1240"/></wire>
+<wire><p1 x="2140" y="1240"/><p2 x="1240" y="1240"/></wire>
+<wire><p1 x="1160" y="1280"/><p2 x="1840" y="1280"/></wire>
+<wire><p1 x="1240" y="1320"/><p2 x="1840" y="1320"/></wire>
+<wire><p1 x="1900" y="1300"/><p2 x="2160" y="1300"/></wire>
+<wire><p1 x="2160" y="1300"/><p2 x="2160" y="1340"/></wire>
+<wire><p1 x="2160" y="1340"/><p2 x="1280" y="1340"/></wire>
+<wire><p1 x="1240" y="1380"/><p2 x="1840" y="1380"/></wire>
+<wire><p1 x="1120" y="1420"/><p2 x="1840" y="1420"/></wire>
+<wire><p1 x="1900" y="1400"/><p2 x="2180" y="1400"/></wire>
+<wire><p1 x="2180" y="1400"/><p2 x="2180" y="1440"/></wire>
+<wire><p1 x="2180" y="1440"/><p2 x="1320" y="1440"/></wire>
+<wire><p1 x="1600" y="1480"/><p2 x="1840" y="1480"/></wire>
+<wire><p1 x="1120" y="1520"/><p2 x="1840" y="1520"/></wire>
+<wire><p1 x="1900" y="1500"/><p2 x="2200" y="1500"/></wire>
+<wire><p1 x="2200" y="1500"/><p2 x="2200" y="1540"/></wire>
+<wire><p1 x="2200" y="1540"/><p2 x="1360" y="1540"/></wire>
+<wire><p1 x="1160" y="1580"/><p2 x="1840" y="1580"/></wire>
+<wire><p1 x="960" y="1620"/><p2 x="1840" y="1620"/></wire>
+<wire><p1 x="1900" y="1600"/><p2 x="2220" y="1600"/></wire>
+<wire><p1 x="2220" y="1600"/><p2 x="2220" y="1640"/></wire>
+<wire><p1 x="2220" y="1640"/><p2 x="1400" y="1640"/></wire>
+<wire><p1 x="1320" y="1680"/><p2 x="1840" y="1680"/></wire>
+<wire><p1 x="920" y="1720"/><p2 x="1840" y="1720"/></wire>
+<wire><p1 x="1900" y="1700"/><p2 x="2240" y="1700"/></wire>
+<wire><p1 x="2240" y="1700"/><p2 x="2240" y="1740"/></wire>
+<wire><p1 x="2240" y="1740"/><p2 x="1440" y="1740"/></wire>
+<wire><p1 x="1280" y="1780"/><p2 x="1840" y="1780"/></wire>
+<wire><p1 x="840" y="1820"/><p2 x="1840" y="1820"/></wire>
+<wire><p1 x="1900" y="1800"/><p2 x="2260" y="1800"/></wire>
+<wire><p1 x="2260" y="1800"/><p2 x="2260" y="1840"/></wire>
+<wire><p1 x="2260" y="1840"/><p2 x="1480" y="1840"/></wire>
+<wire><p1 x="1000" y="1880"/><p2 x="1840" y="1880"/></wire>
+<wire><p1 x="840" y="1920"/><p2 x="1840" y="1920"/></wire>
+<wire><p1 x="1900" y="1900"/><p2 x="2280" y="1900"/></wire>
+<wire><p1 x="2280" y="1900"/><p2 x="2280" y="1940"/></wire>
+<wire><p1 x="2280" y="1940"/><p2 x="1520" y="1940"/></wire>
+<wire><p1 x="680" y="1980"/><p2 x="1840" y="1980"/></wire>
+<wire><p1 x="960" y="2020"/><p2 x="1840" y="2020"/></wire>
+<wire><p1 x="1900" y="2000"/><p2 x="2300" y="2000"/></wire>
+<wire><p1 x="2300" y="2000"/><p2 x="2300" y="2040"/></wire>
+<wire><p1 x="2300" y="2040"/><p2 x="1560" y="2040"/></wire>
+<wire><p1 x="1560" y="2080"/><p2 x="1840" y="2080"/></wire>
+<wire><p1 x="1040" y="2120"/><p2 x="1840" y="2120"/></wire>
+<wire><p1 x="1900" y="2100"/><p2 x="2320" y="2100"/></wire>
+<wire><p1 x="2320" y="2100"/><p2 x="2320" y="2140"/></wire>
+<wire><p1 x="2320" y="2140"/><p2 x="1600" y="2140"/></wire>
+<wire><p1 x="1080" y="2180"/><p2 x="1840" y="2180"/></wire>
+<wire><p1 x="720" y="2220"/><p2 x="1840" y="2220"/></wire>
+<wire><p1 x="1900" y="2200"/><p2 x="2340" y="2200"/></wire>
+<wire><p1 x="2340" y="2200"/><p2 x="2340" y="2240"/></wire>
+<wire><p1 x="2340" y="2240"/><p2 x="1640" y="2240"/></wire>
+<wire><p1 x="1080" y="2280"/><p2 x="1840" y="2280"/></wire>
+<wire><p1 x="720" y="2320"/><p2 x="1840" y="2320"/></wire>
+<wire><p1 x="1920" y="2300"/><p2 x="2360" y="2300"/></wire>
+<wire><p1 x="2360" y="2300"/><p2 x="2360" y="2340"/></wire>
+<wire><p1 x="2360" y="2340"/><p2 x="1680" y="2340"/></wire>
+<wire><p1 x="1520" y="2440"/><p2 x="2500" y="2440"/></wire>
+<wire><p1 x="1480" y="2480"/><p2 x="2500" y="2480"/></wire>
+<wire><p1 x="1400" y="2520"/><p2 x="2500" y="2520"/></wire>
+<wire><p1 x="1440" y="2560"/><p2 x="2500" y="2560"/></wire>
+<wire><p1 x="1320" y="2600"/><p2 x="2500" y="2600"/></wire>
+<wire><p1 x="1360" y="2640"/><p2 x="2500" y="2640"/></wire>
+<wire><p1 x="1120" y="2680"/><p2 x="2500" y="2680"/></wire>
+<wire><p1 x="1640" y="2720"/><p2 x="2500" y="2720"/></wire>
+<wire><p1 x="1680" y="2760"/><p2 x="2500" y="2760"/></wire>
+<wire><p1 x="600" y="0"/><p2 x="600" y="980"/></wire>
+<wire><p1 x="640" y="40"/><p2 x="640" y="1020"/></wire>
+<wire><p1 x="680" y="80"/><p2 x="680" y="1980"/></wire>
+<wire><p1 x="720" y="120"/><p2 x="720" y="1120"/></wire>
+<wire><p1 x="720" y="1120"/><p2 x="720" y="2220"/></wire>
+<wire><p1 x="720" y="2220"/><p2 x="720" y="2320"/></wire>
+<wire><p1 x="760" y="160"/><p2 x="760" y="1220"/></wire>
+<wire><p1 x="800" y="200"/><p2 x="800" y="780"/></wire>
+<wire><p1 x="840" y="240"/><p2 x="840" y="880"/></wire>
+<wire><p1 x="840" y="880"/><p2 x="840" y="1820"/></wire>
+<wire><p1 x="840" y="1820"/><p2 x="840" y="1920"/></wire>
+<wire><p1 x="880" y="280"/><p2 x="880" y="480"/></wire>
+<wire><p1 x="920" y="320"/><p2 x="920" y="1720"/></wire>
+<wire><p1 x="960" y="540"/><p2 x="960" y="1620"/></wire>
+<wire><p1 x="960" y="1620"/><p2 x="960" y="2020"/></wire>
+<wire><p1 x="1000" y="640"/><p2 x="1000" y="1880"/></wire>
+<wire><p1 x="1040" y="740"/><p2 x="1040" y="2120"/></wire>
+<wire><p1 x="1080" y="840"/><p2 x="1080" y="1080"/></wire>
+<wire><p1 x="1080" y="1080"/><p2 x="1080" y="2180"/></wire>
+<wire><p1 x="1080" y="2180"/><p2 x="1080" y="2280"/></wire>
+<wire><p1 x="1120" y="940"/><p2 x="1120" y="1420"/></wire>
+<wire><p1 x="1120" y="1420"/><p2 x="1120" y="1520"/></wire>
+<wire><p1 x="1120" y="1520"/><p2 x="1120" y="2680"/></wire>
+<wire><p1 x="1160" y="1040"/><p2 x="1160" y="1280"/></wire>
+<wire><p1 x="1160" y="1280"/><p2 x="1160" y="1580"/></wire>
+<wire><p1 x="1200" y="1140"/><p2 x="1200" y="1180"/></wire>
+<wire><p1 x="1240" y="680"/><p2 x="1240" y="1240"/></wire>
+<wire><p1 x="1240" y="1240"/><p2 x="1240" y="1320"/></wire>
+<wire><p1 x="1240" y="1320"/><p2 x="1240" y="1380"/></wire>
+<wire><p1 x="1280" y="580"/><p2 x="1280" y="1340"/></wire>
+<wire><p1 x="1280" y="1340"/><p2 x="1280" y="1780"/></wire>
+<wire><p1 x="1320" y="1440"/><p2 x="1320" y="1680"/></wire>
+<wire><p1 x="1320" y="1680"/><p2 x="1320" y="2600"/></wire>
+<wire><p1 x="1360" y="1540"/><p2 x="1360" y="2640"/></wire>
+<wire><p1 x="1400" y="1640"/><p2 x="1400" y="2520"/></wire>
+<wire><p1 x="1440" y="1740"/><p2 x="1440" y="2560"/></wire>
+<wire><p1 x="1480" y="1840"/><p2 x="1480" y="2480"/></wire>
+<wire><p1 x="1520" y="1940"/><p2 x="1520" y="2440"/></wire>
+<wire><p1 x="1560" y="2040"/><p2 x="1560" y="2080"/></wire>
+<wire><p1 x="1600" y="1480"/><p2 x="1600" y="2140"/></wire>
+<wire><p1 x="1640" y="2240"/><p2 x="1640" y="2720"/></wire>
+<wire><p1 x="1680" y="2340"/><p2 x="1680" y="2760"/></wire>
+</wires>
+<measurementOrdering/>
+</circuit>
